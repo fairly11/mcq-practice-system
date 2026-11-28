@@ -1,0 +1,19 @@
+[
+  {
+    "id": "books",
+    "questionIds": [
+      "Q006",
+      "Q007"
+    ],
+    "sourcePages": []
+  },
+  {
+    "id": "shop",
+    "questionIds": [
+      "Q008",
+      "Q009",
+      "Q010"
+    ],
+    "sourcePages": []
+  }
+]

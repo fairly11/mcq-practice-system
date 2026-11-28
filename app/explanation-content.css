@@ -1,0 +1,24 @@
+.explanation-text-content { padding: 24px; font-size: 1rem; line-height: 1.9; overflow-wrap: anywhere; user-select: text; }
+.explanation-text-content section + section { margin-top: 24px; }
+.explanation-text-content h3 { margin: 0 0 10px; font-size: 1rem; color: var(--ink, #203b4b); }
+.explanation-text-content p { margin: 0; }
+.explanation-text-content p + p { margin-top: .8em; }
+.explanation-options ol { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.explanation-options li { display: grid; grid-template-columns: 20px 24px minmax(0, 1fr); gap: 10px; padding: 14px 16px; }
+.explanation-options li + li { border-top: 1px solid var(--line); }
+.explanation-options .option-reason-correct { background: var(--teal-light); }
+.explanation-choice-key { font-weight: 700; }
+.explanation-choice-mark { text-align: center; }
+.option-reason-correct .explanation-choice-mark { color: var(--teal-dark); font-weight: 700; }
+.explanation-points { padding: 18px 20px; border-left: 4px solid var(--teal); border-radius: 4px; background: var(--teal-light); }
+.explanation-modification { color: var(--muted); font-size: .9375rem; }
+.explanation-missing { margin: 24px; }
+.explanation-source { margin-top: 12px !important; font-size: .875rem; }
+@media (max-width: 760px) {
+  .explanation-text-content { padding: 20px 18px; }
+  .explanation-options li { padding: 12px; gap: 8px; grid-template-columns: 16px 20px minmax(0, 1fr); }
+  .explanation-points { padding: 15px 16px; }
+}
+@media (max-width: 480px) {
+  .explanation-text-content { padding: 18px 16px; }
+}

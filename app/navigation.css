@@ -1,0 +1,93 @@
+.app-menu-trigger {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 35;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--navy);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  box-shadow: 0 2px 7px #1537470a;
+}
+.app-menu-trigger:hover { background: #eaf3f4; }
+.app-navigation-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(320px, 85vw);
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--navy);
+  color: #e7f0f5;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: 8px 0 35px #09232d30;
+}
+.app-navigation-drawer:not([open]) { display: none; }
+.app-navigation-drawer[open] { display: flex; flex-direction: column; }
+.app-navigation-drawer::backdrop { background: #0c233b75; }
+.app-navigation-heading {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  min-height: 68px;
+  padding: 12px 20px 6px 26px;
+  color: #b9cfdc;
+  font-size: .875rem;
+}
+.app-menu-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 8px;
+  color: #e7f0f5;
+}
+.app-menu-close:hover { background: #285363; }
+.app-navigation-content { display: flex; flex: 1 0 auto; min-height: 0; }
+/* Restore the vertical navigation at every width, including the old mobile tabs. */
+.app-navigation-drawer .sidebar {
+  position: static;
+  inset: auto;
+  width: 100%;
+  min-height: 100%;
+  padding: 10px 22px 27px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.app-navigation-drawer .brand { gap: 12px; font-size: 1.25rem; padding: 0 6px; }
+.app-navigation-drawer .brand-icon { width: 42px; height: 42px; }
+.app-navigation-drawer .brand small { font-size: .8125rem; }
+.app-navigation-drawer .sidebar-caption { display: block; margin: 36px 12px 14px; }
+.app-navigation-drawer .main-nav { display: flex; flex-direction: column; justify-content: flex-start; gap: 8px; margin-top: 0; }
+.app-navigation-drawer .nav-item {
+  flex: none;
+  justify-content: flex-start;
+  min-height: 48px;
+  padding: 11px 13px;
+  gap: 12px;
+  border-radius: 9px;
+  text-align: left;
+  font-size: .9375rem;
+}
+.app-navigation-drawer .nav-item svg { width: 20px; }
+.app-navigation-drawer .nav-item.active { background: #285363; color: #fff; }
+.app-navigation-drawer .nav-count { display: inline; }
+.app-navigation-drawer .sidebar-progress { display: block; padding: 16px 14px; margin: 28px 1px 0; }
+.app-navigation-drawer .sidebar-bottom { display: flex; padding: 32px 8px 0; margin-top: auto; }
+@media (max-width: 760px) {
+  .app-menu-trigger { top: 10px; left: 15px; }
+}

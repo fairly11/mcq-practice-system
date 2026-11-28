@@ -1,0 +1,152 @@
+[
+  {
+    "id": "Q001",
+    "order": 1,
+    "section": "A",
+    "subject": "算数",
+    "kind": "単一選択",
+    "referencePages": [
+      "1"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "e",
+    "questionText": "次の数のうち、最も大きいものはどれか。\na 2\nb 4\nc 6\nd 8\ne 10"
+  },
+  {
+    "id": "Q002",
+    "order": 2,
+    "section": "A",
+    "subject": "算数",
+    "kind": "複数選択",
+    "referencePages": [
+      "1"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "c,d",
+    "questionText": "次の数のうち、偶数を2つ選べ。\na 1\nb 3\nc 4\nd 8\ne 9"
+  },
+  {
+    "id": "Q003",
+    "order": 3,
+    "section": "A",
+    "subject": "算数",
+    "kind": "複数選択",
+    "referencePages": [
+      "2"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "a,c,e",
+    "questionText": "次の図形のうち、3本以上の直線で囲まれた多角形を3つ選べ。\na 三角形\nb 円\nc 四角形\nd 楕円\ne 五角形"
+  },
+  {
+    "id": "Q004",
+    "order": 4,
+    "section": "A",
+    "subject": "算数",
+    "kind": "数値",
+    "referencePages": [
+      "2"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "038",
+    "questionText": "3を8で割った値を、小数第3位を四捨五入して小数第2位まで求めよ。\n解答：①.②③"
+  },
+  {
+    "id": "Q005",
+    "order": 5,
+    "section": "A",
+    "subject": "一般知識",
+    "kind": "単一選択",
+    "referencePages": [
+      "3"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "c",
+    "questionText": "水が液体から気体になる変化を表す言葉はどれか。\na 凝固\nb 融解\nc 蒸発\nd 凝縮"
+  },
+  {
+    "id": "Q006",
+    "order": 6,
+    "section": "B",
+    "subject": "読解",
+    "kind": "単一選択",
+    "referencePages": [
+      "3"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "b",
+    "questionText": "図書室に赤い本が3冊、青い本が5冊ある。\nどの本も1冊ずつ数える。\n本は全部で何冊あるか。\na 6冊\nb 8冊\nc 10冊\nd 12冊\ne 15冊"
+  },
+  {
+    "id": "Q007",
+    "order": 7,
+    "section": "B",
+    "subject": "読解",
+    "kind": "単一選択",
+    "referencePages": [
+      "4"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "c",
+    "questionText": "図書室に赤い本が3冊、青い本が5冊ある。\nどの本も1冊ずつ数える。\n青い本を2冊借りた。\n図書室に残る青い本は何冊か。\na 1冊\nb 2冊\nc 3冊\nd 4冊\ne 5冊"
+  },
+  {
+    "id": "Q008",
+    "order": 8,
+    "section": "C",
+    "subject": "算数",
+    "kind": "単一選択",
+    "referencePages": [
+      "4"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "b",
+    "questionText": "架空の売店では、鉛筆1本を60円、ノート1冊を120円で販売している。\n代金に追加の料金はかからない。\n鉛筆2本の代金はいくらか。\na 60円\nb 120円\nc 180円\nd 240円\ne 300円"
+  },
+  {
+    "id": "Q009",
+    "order": 9,
+    "section": "C",
+    "subject": "算数",
+    "kind": "単一選択",
+    "referencePages": [
+      "5"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "c",
+    "questionText": "架空の売店では、鉛筆1本を60円、ノート1冊を120円で販売している。\n代金に追加の料金はかからない。\nノート1冊と鉛筆1本の代金はいくらか。\na 60円\nb 120円\nc 180円\nd 240円\ne 300円"
+  },
+  {
+    "id": "Q010",
+    "order": 10,
+    "section": "C",
+    "subject": "算数",
+    "kind": "単一選択",
+    "referencePages": [
+      "5"
+    ],
+    "questionAssets": [],
+    "explanationAssets": [],
+    "sourcePages": [],
+    "answer": "a",
+    "questionText": "架空の売店では、鉛筆1本を60円、ノート1冊を120円で販売している。\n代金に追加の料金はかからない。\nノート2冊を買って300円払った。\nおつりはいくらか。\na 60円\nb 120円\nc 180円\nd 240円\ne 300円"
+  }
+]
